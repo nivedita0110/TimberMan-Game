@@ -1,0 +1,57 @@
+# Compiled executables
+TimberMan
+TimberMan.exe
+*.exe
+*.out
+*.app
+
+# Object files and libraries
+*.o
+*.obj
+*.lo
+*.la
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

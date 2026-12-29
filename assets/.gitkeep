@@ -1,0 +1,21 @@
+# Place the required original game assets in this folder:
+#
+# Images (PNG):
+#   - background.png
+#   - cloud.png
+#   - bee.png
+#   - tree.png
+#   - branch.png
+#   - player.png
+#   - log.png
+#   - axe.png
+#   - rip.png
+#
+# Font:
+#   - KOMIKAP_.ttf
+#
+# Audio:
+#   - chop.wav
+#
+# NOTE: No placeholder or fake assets are included in this repository.
+# Add your original asset files here before compiling and running the game.
